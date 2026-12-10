@@ -18,3 +18,5 @@ One of my biggest challenges that I ran into was 1: Finding a good topic to make
 
 ## What I would improve if I had more time
 If I had more time, I would make more graphs that could find smaller patterns and I would also add more columns to determine a bigger patterns using the graphs.
+
+Made by Graham Greenberg - https://github.com/ggreenbe 
