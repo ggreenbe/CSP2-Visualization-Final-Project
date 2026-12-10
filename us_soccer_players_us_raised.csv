@@ -1,0 +1,200 @@
+player_name,birth_year,hometown_city,hometown_state,current_or_last_club,league,position,hometown_type
+Luke Brennan,2005,Marietta,GA,Atlanta United,MLS,FW,Suburban
+Matt Edwards,2003,Apex,NC,Atlanta United,MLS,DF,Suburban
+Jay Fortune,2002,Raleigh,NC,Atlanta United,MLS,MF,Urban
+Brandon Vazquez,1998,San Diego,CA,Austin FC,MLS,FW,Urban
+Christian Ramirez,1991,Garden Grove,CA,Austin FC,MLS,FW,Suburban
+Damian Las,2002,Norridge,IL,Austin FC,MLS,GK,Suburban
+Jon Bell,1997,Rockville,MD,Austin FC,MLS,DF,Suburban
+Micah Burton,2006,Mound View,MN,Austin FC,MLS,MF,Suburban
+Brad Stuver,1991,Twinsburg,OH,Austin FC,MLS,GK,Suburban
+Ervin Torres,2007,Laredo,TX,Austin FC,MLS,MF,Urban
+Brandan Craig,2004,Philadelphia,PA,CF Montréal,MLS,DF,Urban
+Jalen Neal,2003,Lakewood,CA,CF Montréal,MLS,DF,Suburban
+Efraín Morales,2004,Decatur,GA,CF Montréal,MLS,DF,Suburban
+Olger Escobar,2006,Lynn,MA,CF Montréal,MLS,MF,Suburban
+Bode Hidalgo,2002,Sandy,UT,CF Montréal,MLS,DF,Suburban
+Tim Ream,1987,St. Louis,MO,Charlotte FC,MLS,DF,Urban
+Aron John,2006,Charlotte,NC,Charlotte FC,MLS,MF,Urban
+Brian Romero,2006,Concord,NC,Charlotte FC,MLS,FW,Suburban
+Henry Kessler,1998,New York,NY,Charlotte FC,MLS,DF,Urban
+Luca de la Torre,1998,San Diego,CA,Charlotte FC,MLS,MF,Urban
+Chris Brady,2004,Naperville,IL,Chicago Fire FC,MLS,GK,Suburban
+Jonathan Dean,1997,Macon,GA,Chicago Fire FC,MLS,DF,Urban
+Mauricio Pineda,1997,Bolingbrook,IL,Chicago Fire FC,MLS,MF,Suburban
+Sergio Oregel Jr.,2005,Chicago,IL,Chicago Fire FC,MLS,MF,Urban
+Andrew Gutman,1996,Hinsdale,IL,Chicago Fire FC,MLS,DF,Suburban
+Dylan Borso,2006,Chicago,IL,Chicago Fire FC,MLS,MF,Urban
+Christopher Cupps,2008,Chicago,IL,Chicago Fire FC,MLS,DF,Urban
+Josh Cohen,1992,Sunnyvale,CA,Chicago Fire FC,MLS,GK,Suburban
+Sam Rogers,1999,Seattle,WA,Chicago Fire FC,MLS,DF,Urban
+Dean Boltz,2006,Palatine,IL,Chicago Fire FC,MLS,FW,Suburban
+Paxten Aaronson,2003,Medford,NJ,Colorado Rapids,MLS,MF,Suburban
+Darren Yapi,2004,Denver,CO,Colorado Rapids,MLS,FW,Urban
+Noah Cobb,2005,Chattanooga,TN,Colorado Rapids,MLS,DF,Urban
+Ted Ku-DiPietro,2002,Oakton,VA,Colorado Rapids,MLS,MF,Suburban
+Dante Sealy,2003,Frisco,TX,Colorado Rapids,MLS,FW,Suburban
+Keegan Rosenberry,1993,Ronks,PA,Colorado Rapids,MLS,DF,Rural
+Reggie Cannon,1998,Grapevine,TX,Colorado Rapids,MLS,DF,Suburban
+Patrick Schulte,2001,St. Charles,MO,Columbus Crew,MLS,GK,Suburban
+Sean Zawadzki,2000,Olmsted Falls,OH,Columbus Crew,MLS,MF,Suburban
+Taha Habroune,2006,Columbus,OH,Columbus Crew,MLS,MF,Urban
+Cole Mrowka,2006,Lincolnshire,IL,Columbus Crew,MLS,MF,Suburban
+Max Arfsten,2001,Fresno,CA,Columbus Crew,MLS,DF,Urban
+Chase Adams,2008,Naperville,IL,Columbus Crew,MLS,FW,Suburban
+Jackson Hopkins,2004,Fredericksburg,VA,D.C. United,MLS,MF,Urban
+Gavin Turner,2007,Fairfax,VA,D.C. United,MLS,MF,Suburban
+Brandon Servania,1999,Birmingham,AL,D.C. United,MLS,MF,Urban
+Jared Stroud,1996,Chester,NJ,D.C. United,MLS,MF,Suburban
+Nathan Ordaz,2004,Van Nuys,CA,D.C. United,MLS,FW,Urban
+Lucas Bartlett,1997,Overland Park,KS,D.C. United,MLS,DF,Suburban
+Félix Samson,2007,Greenwich,CT,FC Cincinnati,MLS,DF,Suburban
+Gerardo Valenzuela,2004,Boca Raton,FL,FC Cincinnati,MLS,FW,Suburban
+Miles Robinson,1997,Arlington,MA,FC Cincinnati,MLS,DF,Suburban
+Roman Celentano,2000,Naperville,IL,FC Cincinnati,MLS,GK,Suburban
+Kristian Fletcher,2005,Bowie,MD,FC Cincinnati,MLS,FW,Suburban
+Tom Barlow,1995,St. Louis,MO,FC Cincinnati,MLS,FW,Urban
+Kyle Smith,1992,Cincinnati,OH,FC Cincinnati,MLS,DF,Urban
+Herbert Endeley,2001,Blaine,MN,FC Dallas,MLS,DF,Suburban
+Nicholas Simmonds,2006,Midlothian,VA,FC Dallas,MLS,FW,Suburban
+Ricky Louis,2004,Fort Myers,FL,FC Dallas,MLS,FW,Urban
+Nolan Norris,2005,Fort Worth,TX,FC Dallas,MLS,DF,Urban
+Logan Farrington,2001,Racine,WI,FC Dallas,MLS,FW,Urban
+Sebastian Lletget,1992,San Francisco,CA,FC Dallas,MLS,MF,Urban
+Duncan McGuire,2001,Omaha,NE,Houston Dynamo FC,MLS,FW,Urban
+Logan Erb,2004,Humble,TX,Houston Dynamo FC,MLS,GK,Suburban
+Nicholas Markanich,1999,Bourbonnais,IL,Houston Dynamo FC,MLS,FW,Suburban
+Reese Miller,2004,Missouri City,TX,Houston Dynamo FC,MLS,DF,Suburban
+Ethan Bartlow,2000,Woodinville,WA,Houston Dynamo FC,MLS,DF,Suburban
+Jack McGlynn,2003,Middle Village,NY,Houston Dynamo FC,MLS,MF,Urban
+Santiago Morales,2007,Weston,FL,Inter Miami CF,MLS,MF,Suburban
+Noah Allen,2004,Pembroke Pines,FL,Inter Miami CF,MLS,DF,Suburban
+Ian Fray,2002,Coconut Creek,FL,Inter Miami CF,MLS,DF,Suburban
+Daniel Pinter,2007,Boynton Beach,FL,Inter Miami CF,MLS,FW,Suburban
+Tyler Hall,2006,Miramar,FL,Inter Miami CF,MLS,DF,Suburban
+Harbor Miller,2007,Fullerton,CA,LA Galaxy,MLS,DF,Suburban
+Mauricio Cuevas,2003,Los Angeles,CA,LA Galaxy,MLS,DF,Urban
+Justin Haak,2001,Brooklyn,NY,LA Galaxy,MLS,MF,Urban
+Jude Terry,2008,Chula Vista,CA,Los Angeles Football Club,MLS,MF,Suburban
+Mark Delgado,1995,Glendora,CA,Los Angeles Football Club,MLS,MF,Suburban
+Ryan Hollingshead,1991,Granite Bay,CA,Los Angeles Football Club,MLS,DF,Suburban
+Jeremy Ebobisse,1997,Bethesda,MD,Los Angeles Football Club,MLS,FW,Suburban
+Anthony Markanich,1999,Bourbonnais,IL,Minnesota United FC,MLS,DF,Suburban
+Devin Padelford,2003,Maplewood,MN,Minnesota United FC,MLS,DF,Suburban
+Darius Randell,2007,Brooklyn Park,MN,Minnesota United FC,MLS,FW,Suburban
+Peter Stroud,2002,Chester,NJ,Minnesota United FC,MLS,MF,Suburban
+Drake Callender,1997,Fair Oaks,CA,Minnesota United FC,MLS,GK,Suburban
+Aziel Jackson,2001,New York,NY,Minnesota United FC,MLS,MF,Urban
+Brian Schwake,2001,West Hartford,CT,Nashville SC,MLS,GK,Suburban
+Thomas Williams,2004,Titusville,FL,Nashville SC,MLS,DF,Urban
+Walker Zimmerman,1993,Lawrenceville,GA,Nashville SC,MLS,DF,Suburban
+Reed Baker-Whiting,2005,Seattle,WA,Nashville SC,MLS,DF,Urban
+Alex Muyl,1995,New York,NY,Nashville SC,MLS,MF,Urban
+Cody Baker,2004,Issaquah,WA,New England Revolution,MLS,DF,Suburban
+Griffin Yow,2002,Clifton,VA,New England Revolution,MLS,FW,Suburban
+Jackson Yueill,1997,Bloomington,MN,New England Revolution,MLS,MF,Suburban
+Judah Siqueira,2009,Easton,MA,New England Revolution,MLS,FW,Suburban
+Matt Turner,1994,Park Ridge,NJ,New England Revolution,MLS,GK,Suburban
+Peyton Miller,2007,Unionville,CT,New England Revolution,MLS,DF,Suburban
+Will Sands,2000,Rye,NY,New England Revolution,MLS,DF,Suburban
+Brooklyn Raines,2005,Chicago,IL,New England Revolution,MLS,MF,Urban
+Ethan Kohler,2005,Campbell,CA,New England Revolution,MLS,DF,Suburban
+Joshua Wynder,2005,Louisville,KY,New England Revolution,MLS,DF,Urban
+Matt Freese,1998,Wayne,PA,New York City FC,MLS,GK,Suburban
+Jonathan Shore,2007,New York,NY,New York City FC,MLS,MF,Urban
+Máximo Carrizo,2008,New York,NY,New York City FC,MLS,MF,Urban
+Keaton Parks,1997,Plano,TX,New York City FC,MLS,MF,Suburban
+James Sands,2000,Rye,NY,New York City FC,MLS,MF,Suburban
+Griffin Dorsey,1999,Evergreen,CO,Orlando City SC,MLS,DF,Suburban
+Justin Ellis,2007,Wellington,FL,Orlando City SC,MLS,FW,Suburban
+Nolan Miller,2004,Troy,MI,Orlando City SC,MLS,DF,Suburban
+Daryl Dike,2000,Edmond,OK,Orlando City SC,MLS,FW,Suburban
+Zakaria Taifi,2005,Orlando,FL,Orlando City SC,MLS,DF,Urban
+Andrew Rick,2006,Bethesda,MD,Philadelphia Union,MLS,GK,Suburban
+Cavan Sullivan,2009,Philadelphia,PA,Philadelphia Union,MLS,MF,Urban
+Indiana Vassilev,2001,Savannah,GA,Philadelphia Union,MLS,MF,Urban
+Malik Jakupovic,2009,Sterling Heights,MI,Philadelphia Union,MLS,FW,Suburban
+Milan Iloski,1999,Escondido,CA,Philadelphia Union,MLS,FW,Suburban
+Nathan Harriel,2001,Oldsmar,FL,Philadelphia Union,MLS,DF,Suburban
+Neil Pierre,2007,Lebanon,PA,Philadelphia Union,MLS,DF,Urban
+Quinn Sullivan,2004,Philadelphia,PA,Philadelphia Union,MLS,MF,Urban
+Frankie Westfield,2005,Philadelphia,PA,Philadelphia Union,MLS,DF,Urban
+Jeremy Rafanello,2000,Delran Township,NJ,Philadelphia Union,MLS,MF,Suburban
+CJ Olney,2006,Hillsborough,NJ,Philadelphia Union,MLS,MF,Suburban
+Ben Bender,2001,Baltimore,MD,Philadelphia Union,MLS,MF,Urban
+Cole Bassett,2001,Littleton,CO,Portland Timbers,MLS,MF,Suburban
+Sawyer Jura,2006,Bend,OR,Portland Timbers,MLS,DF,Urban
+Ian Smith,2002,Spokane,WA,Portland Timbers,MLS,DF,Urban
+Zac McGraw,1997,Torrance,CA,Portland Timbers,MLS,DF,Suburban
+Diego Luna,2003,Sunnyvale,CA,Real Salt Lake,MLS,MF,Suburban
+Justen Glad,1997,Pasadena,CA,Real Salt Lake,MLS,DF,Suburban
+Taylor Booth,2001,Eden,UT,Real Salt Lake,MLS,MF,Rural
+Emeka Eneli,1999,Dublin,OH,Real Salt Lake,MLS,MF,Suburban
+Aiden Hezarkhani,2007,Irvine,CA,Real Salt Lake,MLS,FW,Suburban
+Luca Moisa,2008,Las Vegas,NV,Real Salt Lake,MLS,MF,Urban
+Colin Guske,2007,St. Johns,FL,Real Salt Lake,MLS,MF,Suburban
+Julian Hall,2008,New York City,NY,Red Bull New York,MLS,FW,Urban
+Adri Mehmeti,2009,Staten Island,NY,Red Bull New York,MLS,MF,Urban
+Tanner Rosborough,2008,McDonald,PA,Red Bull New York,MLS,FW,Suburban
+Roald Mitchell,2003,Montclair,NJ,Red Bull New York,MLS,FW,Suburban
+Cameron Harper,2001,Sacramento,CA,Red Bull New York,MLS,MF,Urban
+Duran Ferree,2006,San Diego,CA,San Diego FC,MLS,GK,Urban
+David Vazquez,2006,Los Angeles,CA,San Diego FC,MLS,MF,Urban
+Pedro Soma,2006,Coconut Creek,FL,San Diego FC,MLS,MF,Suburban
+Alejandro Alvarado Jr.,2003,Los Angeles,CA,San Diego FC,MLS,MF,Urban
+CJ Dos Santos,2000,Philadelphia,PA,San Diego FC,MLS,GK,Urban
+Daniel Munie,2000,Maryland Heights,MO,San Jose Earthquakes,MLS,DF,Suburban
+Niko Tsakiris,2005,Saratoga,CA,San Jose Earthquakes,MLS,MF,Suburban
+Cruz Medina,2006,San Francisco,CA,San Jose Earthquakes,MLS,MF,Urban
+Kaedren Spivey,2009,San Jose,CA,San Jose Earthquakes,MLS,MF,Urban
+Nick Lima,1994,Castro Valley,CA,San Jose Earthquakes,MLS,DF,Suburban
+DeJuan Jones,1997,Lansing,MI,San Jose Earthquakes,MLS,DF,Urban
+Beau Leroux,2003,San Jose,CA,San Jose Earthquakes,MLS,MF,Urban
+Cristian Roldan,1995,Pico Rivera,CA,Seattle Sounders FC,MLS,MF,Suburban
+Hassani Dotson,1997,Federal Way,WA,Seattle Sounders FC,MLS,DF,Suburban
+Jackson Ragen,1998,Seattle,WA,Seattle Sounders FC,MLS,DF,Urban
+Jordan Morris,1994,Seattle,WA,Seattle Sounders FC,MLS,FW,Urban
+Kalani Kossa-Rienzi,2002,Berkeley,CA,Seattle Sounders FC,MLS,DF,Urban
+Paul Arriola,1995,Chula Vista,CA,Seattle Sounders FC,MLS,MF,Suburban
+Paul Rothrock,1999,Seattle,WA,Seattle Sounders FC,MLS,MF,Urban
+Ryan Sailor,1998,Centennial,CO,Seattle Sounders FC,MLS,DF,Suburban
+Snyder Brunell,2007,Kirkland,WA,Seattle Sounders FC,MLS,MF,Suburban
+Stuart Hawkins,2006,Fox Island,WA,Seattle Sounders FC,MLS,DF,Rural
+Jansen Miller,2002,St. Louis,MO,Sporting Kansas City,MLS,DF,Urban
+Jake Davis,2002,Rochester,MI,Sporting Kansas City,MLS,MF,Suburban
+Jacob Bartlett,2005,Overland Park,KS,Sporting Kansas City,MLS,MF,Suburban
+Ian James,2008,St. Paul,MN,Sporting Kansas City,MLS,DF,Urban
+Owen Wolff,2004,Snellville,GA,Sporting Kansas City,MLS,MF,Suburban
+Ruben Ramos Jr.,2007,La Puente,CA,Sporting Kansas City,MLS,FW,Suburban
+John Pulskamp,2001,Bakersfield,CA,Sporting Kansas City,MLS,GK,Urban
+Miguel Perez,2005,St. Louis,MO,St. Louis CITY SC,MLS,MF,Urban
+Caden Glover,2007,Columbia,IL,St. Louis CITY SC,MLS,FW,Suburban
+Tyson Pearce,2007,St. Charles,MO,St. Louis CITY SC,MLS,MF,Suburban
+Josh Sargent,2000,O'Fallon,MO,Toronto FC,MLS,FW,Suburban
+Djordje Mihailovic,1998,Lemont,IL,Toronto FC,MLS,MF,Suburban
+Henry Wingo,1995,Seattle,WA,Toronto FC,MLS,DF,Urban
+Brian White,1996,Flemington,NJ,Vancouver Whitecaps FC,MLS,FW,Suburban
+Tristan Blackmon,1996,Las Vegas,NV,Vancouver Whitecaps FC,MLS,DF,Urban
+Tate Johnson,2005,Tampa,FL,Vancouver Whitecaps FC,MLS,DF,Urban
+Oliver Larraz,2001,Denver,CO,Vancouver Whitecaps FC,MLS,MF,Urban
+Sebastian Berhalter,2001,Columbus,OH,Vancouver Whitecaps FC,MLS,MF,Urban
+Tyler Adams,1999,Wappingers Falls,NY,AFC Bournemouth,Premier League,MF,Suburban
+Gabriel Slonina,2004,Addison,IL,Chelsea,Premier League,GK,Suburban
+Haji Wright,1998,Los Angeles,CA,Coventry City,Premier League,FW,Urban
+Chris Richards,2000,Birmingham,AL,Crystal Palace,Premier League,DF,Urban
+Zavier Gozo,2007,Eagle Mountain,UT,Crystal Palace,Premier League,FW,Suburban
+Brenden Aaronson,2000,Medford,NJ,Leeds United,Premier League,MF,Suburban
+Alex Freeman,2004,Plantation,FL,Villarreal CF,La Liga,DF,Suburban
+Christian Pulisic,1998,Hershey,PA,AC Milan,Serie A,FW,Suburban
+Weston McKennie,1998,Little Elm,TX,Juventus,Serie A,MF,Suburban
+Benjamin Cremaschi,2005,Miami,FL,Parma,Serie A,MF,Urban
+Gianluca Busio,2002,Greensboro,NC,Venezia,Serie A,MF,Urban
+Joe Scally,2002,Lake Grove,NY,Borussia Mönchengladbach,Bundesliga,DF,Suburban
+Cole Campbell,2006,Houston,TX,SV Elversberg,Bundesliga,FW,Urban
+Timothy Weah,2000,Brooklyn,NY,Olympique de Marseille,Ligue 1,FW,Urban
+Tanner Tessmann,2001,Birmingham,AL,Olympique Lyonnais,Ligue 1,MF,Urban
+Bryan Reynolds,2001,Fort Worth,TX,Stade Rennais,Ligue 1,DF,Urban
+Gio Reyna,2002,Bedford,NY,Strasbourg,Ligue 1,MF,Suburban
+Mark McKenzie,1999,Bear,DE,Toulouse FC,Ligue 1,DF,Suburban
+Kevin Paredes,2003,South Riding,VA,FC Utrecht,Eredivisie,MF,Suburban
+Ricardo Pepi,2003,El Paso,TX,PSV Eindhoven,Eredivisie,FW,Urban
